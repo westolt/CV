@@ -119,22 +119,139 @@ main h2 {
 }
 
 .it-skills-table td.skillname {
+  width: 30%;
   border-right: 1px solid #4b5874;
 }
 
 @media print {
+  @page {
+    size: A4;
+    margin: 7mm;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
   body {
     margin: 0;
     padding: 0;
+    background: white;
+    font-size: 9pt;
   }
-  body, .cv-container {
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-    background-color: #f0f0f0 !important;
+
+  .container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    gap: 0.6rem;
+    align-items: stretch;
   }
-  .cv-container {
-    border: 2px solid #333 !important;
-    height: auto !important;
-    page-break-inside: avoid;
+
+  aside {
+    width: 28%;
+    flex-shrink: 0;
+    margin-right: 0;
+    padding: 0.5rem;
+    background-color: #3d485f !important;
+    color: aliceblue !important;
+    break-inside: auto;
+    align-self: stretch;
+  }
+
+  main {
+    width: 72%;
+    max-width: none;
+    flex-grow: 1;
+    line-height: 1.15;
+    font-size: 8.5pt;
+  }
+
+  aside p,
+  aside li {
+    font-size: 8pt;
+  }
+
+  aside h2,
+  main h2 {
+    font-size: 11pt;
+    margin-top: 0.5rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .profile img {
+    width: 120px !important;
+  }
+
+  main section {
+    margin-bottom: 0.5rem;
+  }
+
+  main ul {
+    padding-left: 1.2rem;
+    margin-top: 0.3rem;
+    margin-bottom: 0.5rem;
+  }
+
+  main li {
+    margin-bottom: 0.15rem;
+  }
+
+  main h3 {
+    font-size: 9pt;
+    margin-top: 0.4rem;
+    margin-bottom: 0.2rem;
+  }
+
+  main p {
+    margin-top: 0.2rem;
+    margin-bottom: 0.3rem;
+  }
+
+  article.project {
+    margin-bottom: 0.5rem;
+    break-inside: auto;
+  }
+
+  article.project h3 {
+    margin-top: 0.4rem;
+    margin-bottom: 0.2rem;
+  }
+
+  article.project ul {
+    margin-top: 0.2rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .it-skills-section {
+    break-before: auto;
+    page-break-before: auto;
+    break-inside: avoid;
+  }
+
+  .it-skills-table {
+    font-size: 8pt;
+    table-layout: fixed;
+    width: 100%;
+  }
+
+  .it-skills-table td {
+    overflow-wrap: break-word;
+    padding: 3px;
+  }
+
+  .it-skills-table td.skillname {
+    width: 30%;
+  }
+
+  h2, h3 {
+    break-after: avoid;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
   }
 }
