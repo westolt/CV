@@ -27,8 +27,8 @@
       <section class="side_sections">
         <h2>Language Skills</h2>
         <ul>
-          <li>Finnish — Native</li>
-          <li>English — Fluent</li>
+          <li>Finnish - Native</li>
+          <li>English - Fluent</li>
         </ul>
       </section>
       
@@ -114,92 +114,260 @@
           </li>
         </ul>
       </section>
-
+      
       <section>
         <h2>Projects</h2>
-        <ul>
-        <h3>Statcade — Full-Stack Web Arcade Platform</h3>
 
-        <p>
-          <a href="https://backend-white-bush-6765.fly.dev">
-            <strong>Live demo</strong>
-          </a></br>
+        <article class="project">
+          <h3>Statcade - Full Stack Web Arcade Platform</h3>
 
-          <a href="https://github.com/westolt/Statcade.git">
-            <strong>GitHub</strong>
-          </a>
-        </p>
+          <p>
+            <a href="https://backend-white-bush-6765.fly.dev">
+              <strong>Live demo</strong>
+            </a>
+            <br>
+            <span>Try all games featured in this CV directly through the live demo.</span>
+            <br>
+            <a href="https://github.com/westolt/Statcade.git">
+              <strong>GitHub</strong>
+            </a>
+          </p>
 
-            <ul>
-              <li>
-                Designed and implemented a full-stack arcade platform
-              </li>
-              <li>
-                Currently features a custom typing test game with real-time input validation and WPM calculation
-              </li>
-              <li>
-                Built end-to-end: frontend, backend, database, cloud services, CI, and deployment
-              </li>
-              <li>
-                Implemented user authentication and authorization using token-based login
-              </li>
-              <li>
-                Developed backend logic for highscores, statistics, and reward unlocking/equipping
-              </li>
-              <li>
-                Wrote unit, integration, and end-to-end tests; automated CI with GitHub Actions
-              </li>
-            </ul>
+          <ul>
+            <li>
+              Designed and implemented a full stack arcade platform
+            </li>
+            <li>
+              Features a custom typing test game with real-time
+              input validation and WPM calculation
+            </li>
+            <li>
+              Built end-to-end: frontend, backend, database, cloud services,
+              CI, and deployment
+            </li>
+            <li>
+              Implemented user authentication and authorization using
+              token-based login
+            </li>
+            <li>
+              Developed backend logic for highscores, statistics,
+              and reward unlocking/equipping
+            </li>
+            <li>
+              Wrote unit, integration, and end-to-end tests;
+              automated CI with GitHub Actions
+            </li>
+          </ul>
 
-            <p><strong>Technologies:</strong></p>
-            <ul>
-              <li>Frontend: React (Vite), JavaScript, CSS</li>
-              <li>Backend: Node.js, Express, REST APIs</li>
-              <li>Database: PostgreSQL, Sequelize</li>
-              <li>Cloud & DevOps: Fly.io, Neon, Cloudinary, GitHub Actions, Codecov</li>
-            </ul>
+          <p>
+            <strong>Technologies:</strong>
+          </p>
+          <ul>
+            <li>Frontend: React (Vite), JavaScript, CSS</li>
+            <li>Backend: Node.js, Express, REST APIs</li>
+            <li>Database: PostgreSQL, Sequelize</li>
+            <li>
+              Cloud & DevOps: Fly.io, Neon, Cloudinary,
+              GitHub Actions, Codecov
+            </li>
+          </ul>
 
-            <p><strong>Project size:</strong> ~200 hours of independent development</p>
+          <p>
+            <strong>Project size:</strong>
+            ~200 hours of independent development
+          </p>
+        </article>
 
-            <h3>Shopping List App</h3>
-              <a href="https://github.com/westolt/shopping_list">
-                  <strong>GitHub</strong>
-              </a>
-            <ul>
-              <li>
-                Web application for creating and managing shared shopping lists
-              </li>
-              <li>
-                Built with Python, Flask, and SQLite
-              </li>
-            </ul>
+        <article class="project">
+          <h3>Turn Based Combat - Player vs Player Multiplayer Game</h3>
 
+          <p>
+            <a href="https://github.com/westolt/TBC">
+              <strong>GitHub</strong>
+            </a>
+          </p>
+
+          <ul>
+            <li>
+              Designed and developed a turn based multiplayer game
+              with real-time communication using WebSockets
+            </li>
+            <li>
+              Implemented a lobby system supporting lobby creation,
+              joining, and multiplayer sessions
+            </li>
+            <li>
+              Developed server authoritative game logic,
+              validating player actions on the backend before
+              resolving each turn
+            </li>
+            <li>
+              Implemented a single player mode against an AI opponent
+            </li>
+            <li>
+              Created all game assets from scratch using Procreate and implemented
+              animated graphics using PixiJS
+            </li>
+            <li>
+              Deployed the frontend on Vercel and the backend on Fly.io
+            </li>
+          </ul>
+
+          <p>
+            <strong>Technologies:</strong>
+          </p>
+          <ul>
+            <li>Frontend: TypeScript, PixiJS</li>
+            <li>Backend: TypeScript, Node.js, WebSockets</li>
+            <li>Deployment: Vercel, Fly.io</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <h3>Procedural Dungeon Generation - Algorithmic Game Demo</h3>
+
+          <p>
+            <a href="https://github.com/westolt/Procedurally-Generated-Dungeon">
+              <strong>GitHub</strong>
+            </a>
+          </p>
+
+          <ul>
+            <li>
+              Developed a procedural dungeon generation system using
+              a 20x20 grid and randomly placed rooms
+            </li>
+            <li>
+              Implemented Delaunay triangulation using the
+              Bowyer-Watson algorithm to determine room connections
+            </li>
+            <li>
+              Applied Prim's algorithm to generate a minimum spanning
+              tree, ensuring all rooms are connected without unnecessary loops
+            </li>
+            <li>
+              Implemented A* pathfinding with Manhattan distance heuristics
+              for corridor generation and octile distance heuristics
+              for player navigation
+            </li>
+            <li>
+              Developed automatic character navigation using click-to-move
+              controls
+            </li>
+          </ul>
+
+          <p>
+            <strong>Technologies:</strong>
+          </p>
+          <ul>
+            <li>TypeScript, PixiJS</li>
+            <li>Algorithms: Delaunay Triangulation, Minimum Spanning Tree,
+              A* Pathfinding</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <h3>Slot Machine - Game</h3>
+
+          <p>
+            <a href="https://github.com/westolt/Slot-Machine">
+              <strong>GitHub</strong>
+            </a>
+          </p>
+
+          <ul>
+            <li>
+              Developed a three reel slot machine game using
+              TypeScript, Node.js, and PixiJS
+            </li>
+            <li>
+              Implemented server-side random outcome generation,
+              keeping game logic separate from the frontend
+            </li>
+            <li>
+              Designed and illustrated custom game symbols using Krita
+            </li>
+            <li>
+              Deployed the frontend on Vercel and the backend on Fly.io
+            </li>
+          </ul>
+
+          <p>
+            <strong>Technologies:</strong>
+            TypeScript, Node.js, PixiJS, Vercel, Fly.io
+          </p>
+        </article>
+
+        <article class="project">
+          <h3>Shopping List App</h3>
+
+          <p>
+            <a href="https://github.com/westolt/shopping_list">
+              <strong>GitHub</strong>
+            </a>
+          </p>
+
+          <ul>
+            <li>
+              Developed a web application for creating and managing
+              shared shopping lists
+            </li>
+            <li>
+              Built with Python, Flask, and SQLite
+            </li>
+          </ul>
+        </article>
+
+      </section>
+
+
+      
       <section class="it-skills-section">
         <h2>IT Skills</h2>
         <table class="it-skills-table">
           <tr>
-            <td class="skillname">JavaScript + React</td>
-            <td>Experienced (Built full-stack project Statcade)</td>
+            <td class="skillname">TypeScript</td>
+            <td>Experienced (Used extensively in multiple game development projects and in professional software development at Veikkaus, as part of the GDTT team)</td>
           </tr>
           <tr>
-            <td class="skillname">Node.js</td>
-            <td>Experienced (Completed Full Stack Open course covering Node.js, Express, REST APIs; used for personal full-stack project)</td>
+            <td class="skillname">C</td>
+            <td>Basic knowledge (Completed university coursework in low-level programming)</td>
+          </tr>
+          <tr>
+            <td class="skillname">JavaScript + React</td>
+            <td>Experienced (Built full-stack web applications)</td>
+          </tr>
+          <tr>
+            <td class="skillname">Node.js + Express</td>
+            <td>Experienced (Backend development, REST APIs, and server-side game logic)</td>
+          </tr>
+          <tr>
+            <td class="skillname">WebSockets</td>
+            <td>Practical experience (Implemented real-time multiplayer communication and lobby systems)</td>
+          </tr>
+          <tr>
+            <td class="skillname">PixiJS</td>
+            <td>Practical experience (2D graphics, game development, and animations)</td>
           </tr>
           <tr>
             <td class="skillname">PostgreSQL</td>
             <td>Experienced (Database design and ORM with Sequelize)</td>
           </tr>
           <tr>
-            <td class="skillname">Git & GitHub</td>
-            <td>Daily use (Version control, collaboration, CI/CD workflows)</td>
+            <td class="skillname">Git, GitHub & GitLab</td>
+            <td>Daily use (Version control, team collaboration, and CI/CD workflows)</td>
           </tr>
           <tr>
             <td class="skillname">HTML, CSS</td>
-            <td>Strong knowledge (Used in full-stack project development and in this CV)</td>
+            <td>Strong knowledge (Frontend development)</td>
           </tr>
           <tr>
             <td class="skillname">Python</td>
-            <td>Used in University coursework</td>
+            <td>Used in university coursework</td>
+          </tr>
+          <tr>
+            <td class="skillname">Cloud & Deployment</td>
+            <td>Practical experience (Vercel, Fly.io, Neon, Cloudinary, GitHub Actions, Codecov)</td>
           </tr>
           <tr>
             <td class="skillname">Linux (Ubuntu, Kali)</td>
@@ -211,10 +379,11 @@
           </tr>
           <tr>
             <td class="skillname">Hardware</td>
-            <td>Experienced (Built and troubleshot multiple PCs, OS installation, configuration)</td>
+            <td>Experienced (PC building, troubleshooting, OS installation, and configuration)</td>
           </tr>
         </table>
       </section>
+
 
         </section>
         </ul>
